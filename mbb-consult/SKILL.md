@@ -1,6 +1,10 @@
 ---
 name: mbb-consult
 description: Structure and solve management-consulting work using MBB-style problem solving, case frameworks, primary research, Pyramid Principle communication, and the consulting resources cataloged from Ananya's "Gold links" reel. Use for consulting cases, issue trees, hypotheses, executive recommendations, market or industry research, consulting decks and memos, case-interview preparation, structured communication, or requests for MBB learning resources and links.
+license: MIT
+metadata:
+  author: agrawalparth08
+  version: "1.1.0"
 ---
 
 # MBB Consult
