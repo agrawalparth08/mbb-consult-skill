@@ -1,0 +1,4 @@
+interface:
+  display_name: "MBB Consult"
+  short_description: "Consulting research, cases, and communication"
+  default_prompt: "Use $mbb-consult to structure this consulting problem and support the recommendation with the right primary sources."
